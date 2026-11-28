@@ -14,12 +14,12 @@ const newBook = {
     published: true,
     author: authors[0],
     genres: ["Programming", "Advanced"],
-    format: BookFormat.HARDCOVER,
+    format: BookFormat.Hardcover,
     language: "English"
 };
 addBook(books, newBook);
 console.log("\nახალი წიგნი დამატებულია!\n");
 // --- ყველა წიგნის ჩვენება ---
 books.forEach(book => {
-    console.log(`${book.title} - ფორმატი: ${formatToString(book.format)}`);
+    console.log(`${book.title} - ფორმატი: ${book.format ? formatToString(book.format) : 'No format'}`);
 });

@@ -13,7 +13,7 @@ export const books = [
         published: true,
         author: authors[0],
         genres: ["Programming", "Technology"],
-        format: BookFormat.EBOOK,
+        format: BookFormat.Ebook,
         language: "Georgian"
     },
     {
@@ -23,7 +23,7 @@ export const books = [
         published: false,
         author: authors[1],
         genres: ["Programming", "Education"],
-        format: BookFormat.PAPERBACK,
+        format: null,
         language: "English"
     }
 ];
