@@ -1,6 +1,11 @@
 import * as api from './api.ts';
 
 describe('fetchData', () => {
+  afterEach(() => {
+    jest.useRealTimers();
+    jest.restoreAllMocks();
+  });
+
   it('should return correct object for given id', async () => {
     // Arrange
     const idMock = 42;
@@ -11,7 +16,6 @@ describe('fetchData', () => {
 
     // Assert
     expect(result).toEqual(resultMock);
-    /* expect(result).toHaveBeenCalledWith(); */
   });
 
   it('should resolve after 100ms delay using fake timers', async () => {
@@ -22,7 +26,7 @@ describe('fetchData', () => {
 
     // Act
     const promise = api.fetchData(idMock);
-    jest.advanceTimersByTime(100);
+    await jest.advanceTimersByTimeAsync(100);
     const result = await promise;
 
     // Assert
@@ -38,7 +42,7 @@ describe('fetchData', () => {
     await api.fetchData(idMock);
 
     // Assert
-    expect(spy).toHaveBeenCalledWith(99);
+    expect(spy).toHaveBeenCalledWith(idMock);
     expect(spy).toHaveBeenCalled();
     expect(spy).toHaveBeenCalledTimes(1);
   });
