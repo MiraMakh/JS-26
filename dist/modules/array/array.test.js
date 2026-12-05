@@ -1,4 +1,4 @@
-import * as arrayUtils from './array';
+import * as arrayUtils from "./array.js";
 describe('Array', () => {
     afterEach(() => {
         jest.restoreAllMocks();

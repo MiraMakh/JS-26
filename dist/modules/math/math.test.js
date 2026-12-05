@@ -1,4 +1,4 @@
-import * as mathUtils from './math';
+import * as mathUtils from "./math.js";
 describe('Math', () => {
     afterEach(() => {
         jest.restoreAllMocks();

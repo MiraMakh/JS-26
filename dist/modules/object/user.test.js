@@ -1,4 +1,4 @@
-import * as userModule from './user';
+import * as userModule from "./user.js";
 describe('User', () => {
     afterEach(() => {
         jest.restoreAllMocks();

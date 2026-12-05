@@ -1,4 +1,4 @@
-import * as stringUtils from './string';
+import * as stringUtils from "./string.js";
 describe('String', () => {
     afterEach(() => {
         jest.restoreAllMocks();

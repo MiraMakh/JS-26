@@ -1,4 +1,4 @@
-import * as mathUtils from './sum';
+import * as mathUtils from "./sum.js";
 describe('sum', () => {
     it('should return the sum of two positive numbers', () => {
         // Arrange
