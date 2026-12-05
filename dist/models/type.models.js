@@ -2,9 +2,14 @@
 // ტიპების განსაზღვრა
 // ===========================
 // წიგნის ფორმატები
+/* export enum BookFormat {
+    HARDCOVER,
+    PAPERBACK,
+    EBOOK
+} */
 export var BookFormat;
 (function (BookFormat) {
-    BookFormat[BookFormat["HARDCOVER"] = 0] = "HARDCOVER";
-    BookFormat[BookFormat["PAPERBACK"] = 1] = "PAPERBACK";
-    BookFormat[BookFormat["EBOOK"] = 2] = "EBOOK";
+    BookFormat["Hardcover"] = "HARDCOVER";
+    BookFormat["Paperback"] = "PAPERBACK";
+    BookFormat["Ebook"] = "EBOOK";
 })(BookFormat || (BookFormat = {}));

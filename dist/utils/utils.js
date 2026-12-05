@@ -11,11 +11,11 @@ export function addBook(books, newBook) {
 // წიგნის ფორმატის სახელის დაბრუნება
 export function formatToString(format) {
     switch (format) {
-        case BookFormat.HARDCOVER:
+        case BookFormat.Hardcover:
             return 'Hardcover';
-        case BookFormat.PAPERBACK:
+        case BookFormat.Ebook:
             return 'Paperback';
-        case BookFormat.EBOOK:
+        case BookFormat.Paperback:
             return 'Ebook';
         default:
             return 'Unknown';
